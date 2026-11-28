@@ -1,0 +1,131 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Visit CAFE ZONE in Vizag for sandwiches, burgers, tea, coffee and desserts.">
+  <title>CAFE ZONE | Your zone for good food</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">
+      <img src="cafe label.jpg" alt="Cafe interior">
+      <span>CAFE <b>ZONE</b></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Visit us</a>
+      <a class="create-account-link" href="signup.html">Create account</a>
+      <a class="login-link" href="login.html">Login</a>
+      <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A classic cafe in Vizag</p>
+        <h1>Good food.<br><span>Good moments.</span></h1>
+        <p>Fresh food, comforting space and something sweet to make your day.</p>
+        <a class="button" href="#menu">Explore our menu</a>
+      </div>
+      <img class="hero-image" src="cafe poster.jpg" alt="Warm cafe interior with sunlight and a table">
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">Made fresh for you</p>
+        <h2>Explore the menu</h2>
+        <p> choose your favourite and feel the taste.</p>
+      </div>
+      <ul class="categories">
+        <li><a href="#sandwiches">Sandwiches</a></li>
+        <li><a href="#burgers">Burgers</a></li>
+        <li><a href="#tea">Tea</a></li>
+        <li><a href="#coffee">Coffee</a></li>
+        <li><a href="#desserts">Desserts</a></li>
+      </ul>
+
+      <section class="menu-category" id="sandwiches">
+        <h2>Sandwiches</h2>
+        <div class="product-grid">
+          <article class="product-card"><img src="Fresh vegetarian sandwich.jpg" alt="Classic Veg Sandwich"><div class="item-info"><span class="veg">Veg</span><h3>Classic Veg Sandwich</h3><p>Toasted bread, fresh vegetables and house dressing.</p><strong>₹120</strong></div></article>
+          <article class="product-card"><img src="Vegetable sandwich with fresh salad.jpg" alt="Paneer Tikka Sandwich"><div class="item-info"><span class="veg">Veg</span><h3>Paneer Tikka Sandwich</h3><p>Spiced paneer, peppers and a creamy tikka spread.</p><strong>₹160</strong></div></article>
+          <article class="product-card"><img src="Grilled Chicken Sandwich.jpg" alt="Grilled chicken sandwich"><div class="item-info"><span class="nonveg">Non-veg</span><h3>Grilled Chicken Sandwich</h3><p>Seasoned grilled chicken with crisp lettuce.</p><strong>₹180</strong></div></article>
+          <article class="product-card"><img src="Chicken Tikka Sandwich.jpg" alt="Chicken Tikka Sandwich"><div class="item-info"><span class="nonveg">Non-veg</span><h3>Chicken Tikka Sandwich</h3><p>Tender tikka chicken, onion and mint mayo.</p><strong>₹200</strong></div></article>
+        </div>
+      </section>
+
+      <section class="menu-category" id="burgers">
+        <h2>Burgers</h2>
+        <div class="product-grid">
+          <article class="product-card"><img src="Veggie burger with vegetables.jpg" alt="Crispy Veg Burger"><div class="item-info"><span class="veg">Veg</span><h3>Crispy Veg Burger</h3><p>Crunchy veggie patty, lettuce and burger sauce.</p><strong>₹130</strong></div></article>
+          <article class="product-card"><img src="Vegetable burger on a tray.jpg" alt="Vegetable burger on a tray"><div class="item-info"><span class="veg">Veg</span><h3>Paneer Burger</h3><p>Grilled paneer, fresh salad and mild spice mayo.</p><strong>₹170</strong></div></article>
+          <article class="product-card"><img src="classic chicken burger.jpg" alt="Classic Chicken Burger"><div class="item-info"><span class="nonveg">Non-veg</span><h3>Classic Chicken Burger</h3><p>Juicy chicken patty with lettuce and house sauce.</p><strong>₹180</strong></div></article>
+          <article class="product-card"><img src="Chicken Cheese Burger.jpg" alt="chicken cheese burger"><div class="item-info"><span class="nonveg">Non-veg</span><h3>Chicken Cheese Burger</h3><p>Chicken patty, melted cheese and a toasted bun.</p><strong>₹200</strong></div></article>
+        </div>
+      </section>
+
+      <section class="menu-category" id="tea">
+        <h2>Indian Tea</h2>
+        <div class="product-grid">
+          <article class="product-card"><img src="masala chai.jpg" alt="masala chai"><div class="item-info"><h3>Masala Chai</h3><p>Indian tea simmered with warming spices.</p><strong>₹80</strong></div></article>
+          <article class="product-card"><img src="ginger tea.jpg" alt="ginger tea"><div class="item-info"><h3>Ginger Tea</h3><p>A soothing cup brewed with fresh ginger.</p><strong>₹90</strong></div></article>
+          <article class="product-card"><img src="elaichi tea.jpg" alt="elaichi tea"><div class="item-info"><h3>Elaichi Tea</h3><p>Classic chai with fragrant cardamom.</p><strong>₹100</strong></div></article>
+          <article class="product-card"><img src="irani chai.jpg" alt="irani chai"><div class="item-info"><h3>Irani Chai</h3><p>Rich, creamy tea with a gentle sweetness.</p><strong>₹130</strong></div></article>
+        </div>
+      </section>
+
+      <section class="menu-category" id="coffee">
+        <h2>Coffee</h2>
+        <div class="product-grid">
+          <article class="product-card"><img src="Espresso.jpg" alt="espresso"><div class="item-info"><h3>Espresso</h3><p>A short, rich shot of freshly brewed coffee.</p><strong>₹70</strong></div></article>
+          <article class="product-card"><img src="cappuccino.jpg" alt="Cappuccino"><div class="item-info"><h3>Cappuccino</h3><p>Espresso with steamed milk and soft foam.</p><strong>₹150</strong></div></article>
+          <article class="product-card"><img src="cafe mocha.jpg" alt="cafe mocha"><div class="item-info"><h3>Cafe Mocha</h3><p>Espresso, chocolate and steamed milk.</p><strong>₹190</strong></div></article>
+          <article class="product-card"><img src="cold coffe.jpg" alt="cold coffe"><div class="item-info"><h3>Cold Coffee</h3><p>Chilled coffee blended smooth and creamy.</p><strong>₹220</strong></div></article>
+          <article class="product-card"><img src="signature cold coffe.jpg" alt="signature cold coffe"><div class="item-info"><h3>Signature Cold Coffee</h3><p>Our special chilled coffee with a rich finish.</p><strong>₹250</strong></div></article>
+        </div>
+      </section>
+
+      <section class="menu-category" id="desserts">
+        <h2>Desserts</h2>
+        <div class="product-grid">
+          <article class="product-card"><img src="Chocolate brownie.jpg" alt="Chocolate Brownie"><div class="item-info"><h3>Chocolate Brownie</h3><p>Warm, fudgy and full of chocolate.</p><strong>₹120</strong></div></article>
+          <article class="product-card"><img src="new york cheese cake.jpg" alt="Cheesecake slice "><div class="item-info"><h3>New York Cheesecake</h3><p>Silky cheesecake with a buttery crumb base.</p><strong>₹220</strong></div></article>
+          <article class="product-card"><img src="chocolate lava cake.jpg" alt="Chocolate lava cake"><div class="item-info"><h3>Chocolate Lava Cake</h3><p>A soft cake with a warm chocolate centre.</p><strong>₹250</strong></div></article>
+          <article class="product-card"><img src="brownie with icecream.jpg" alt="Brownie with icecream"><div class="item-info"><h3>Brownie with Ice Cream</h3><p>Warm brownie served with a scoop of ice cream.</p><strong>₹300</strong></div></article>
+        </div>
+      </section>
+    </section>
+
+    <section class="about section" id="about">
+      <div>
+        <p class="eyebrow">Good food, easy moments</p>
+        <h2>Your comfort zone</h2>
+        <p>Drop by for a quick sandwich, meet over coffee, or settle in with a cup of chai. CAFE ZONE is here for the little breaks that make a day better.</p>
+      </div>
+      <div class="hours">
+        <p class="eyebrow">Come on in</p>
+        <h2>Opening hours</h2>
+        <p>Every day</p>
+        <strong>6:00 AM – 10:00 PM</strong>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="eyebrow">you're always welcome</p>
+      <h2>Visit CAFE ZONE</h2>
+      <p><strong>Location</strong><br>Vizag, Andhra Pradesh</p>
+      <p><strong>Phone</strong><br>76543 21398</p>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#home">CAFE ZONE</a>
+    <p>Your zone for good food.</p>
+  </footer>
+</body>
+</html>
